@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RepellentCharges>Antifungal Charges</RepellentCharges>
+
+  <SprayRepellentLabel>Spray Antifungal</SprayRepellentLabel>
+  <SprayRepellentDesc>Spray an area to protect against blight.</SprayRepellentDesc>
+  <OutOfRepellentCharges>No antifungal charges left.</OutOfRepellentCharges>
+
+  <ReloadSprayerLabel>Reload Sprayer</ReloadSprayerLabel>
+  <ReloadSprayerDesc>Reload with {0}.</ReloadSprayerDesc>
+  <CannotReloadNoAmmo>Cannot reload: no antifungal solution found.</CannotReloadNoAmmo>
+  <ReloadJobMissing>Reload job is missing.</ReloadJobMissing>
+
+  <NoIndustrialComponents>No industrial components available.</NoIndustrialComponents>
+
+  <DesignatorSprayPlantLabel>Treat with antifungal spray</DesignatorSprayPlantLabel>
+  <DesignatorSprayPlantDesc>Mark plant as area mark to be treated with antifungal spray, protecting them from blight.</DesignatorSprayPlantDesc>
+  <PlantAlreadyProtected>This plant is already protected.</PlantAlreadyProtected>
+
+  <DesignatorSprayPlantSingle>Spray single plant</DesignatorSprayPlantSingle>
+  <DesignatorSprayPlantSingleDesc>Mark one plant to be treated with antifungal spray, protecting it from blight.</DesignatorSprayPlantSingleDesc>
+</LanguageData>

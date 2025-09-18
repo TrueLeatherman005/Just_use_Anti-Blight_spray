@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RepellentCharges>Заряды антигрибкового спрея</RepellentCharges>
+
+  <SprayRepellentLabel>Распылить спрей</SprayRepellentLabel>
+  <SprayRepellentDesc>Опрыскать участок антигрибковым спреем для защиты от фитофторы.</SprayRepellentDesc>
+  <OutOfRepellentCharges>Нет зарядов антигрибкового спрея.</OutOfRepellentCharges>
+
+  <ReloadSprayerLabel>Перезарядить опрыскиватель</ReloadSprayerLabel>
+  <ReloadSprayerDesc>Перезарядить с помощью {0}.</ReloadSprayerDesc>
+  <CannotReloadNoAmmo>Невозможно перезарядить: нет раствора.</CannotReloadNoAmmo>
+  <ReloadJobMissing>Задание на перезарядку отсутствует.</ReloadJobMissing>
+
+  <NoIndustrialComponents>Нет промышленных компонентов.</NoIndustrialComponents>
+
+  <DesignatorSprayPlantLabel>Обработать антигрибковым спреем область</DesignatorSprayPlantLabel>
+  <DesignatorSprayPlantDesc>Отметить растения как центр области для обработки антигрибковым спреем, защищающим от фитофторы.</DesignatorSprayPlantDesc>
+  <PlantAlreadyProtected>Это растение уже защищено.</PlantAlreadyProtected>
+
+  <DesignatorSprayPlantSingle>Опрыскать одно растение</DesignatorSprayPlantSingle>
+  <DesignatorSprayPlantSingleDesc>Отметить одно растение для обработки антигрибковым спреем, защищающим от фитофторы.</DesignatorSprayPlantSingleDesc>
+</LanguageData>
+

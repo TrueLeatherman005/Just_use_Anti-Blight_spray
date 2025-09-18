@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>JUBR_BlightRepellentSprayer</defName>
+    <label>Blight resistance sprayer</label>
+    <description>A handheld device for spraying anti-blight solution. While it can be used as a blunt weapon in desperation or manually spray anywhere,but primary function is allow the work of treating plants when equipped. Requires industrial components for reloading its large internal tank. Nota Bene: Since the solution is more than 99% water, spraying causes damage to the fire in area.</description>
+    <graphicData>
+      <texPath>Item/SprayerAntifungal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <costList>
+      <Steel>69</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToMake>15000</WorkToMake>
+      <Mass>12.5</Mass>
+    </statBases>
+
+    <recipeMaker>
+      <researchPrerequisite>Machining</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>FabricationBench</li>
+      </recipeUsers>
+    </recipeMaker>
+
+    <verbs>
+      <li>
+        <verbClass>Just_use_Blight_repellent.Verb_SprayBlightRepellent</verbClass>
+        <hasStandardCommand>false</hasStandardCommand> 
+        <range>8</range>
+        <warmupTime>0.5</warmupTime>
+        <soundCast>FireSpew_Resolve</soundCast>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>false</canTargetPawns>
+          <canTargetBuildings>false</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+
+    <comps Inherit="False">
+      <li Class="Just_use_Blight_repellent.CompProperties_BlightSprayer">
+        <maxCharges>2000</maxCharges>
+        <ammoDef>ComponentIndustrial</ammoDef>
+        <ammoCountToReload>1</ammoCountToReload>
+        <chargesPerReload>400</chargesPerReload>
+        <chargesConsumedPerSpray>10</chargesConsumedPerSpray>
+        <baseReloadTicks>120</baseReloadTicks>
+        <soundReload>Standard_Reload</soundReload>
+      </li>
+      <li Class="CompProperties_Forbiddable"/>
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtWeaponGun</nameMaker>
+        <descriptionMaker>ArtDescription_WeaponGun</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+    </comps>
+
+  </ThingDef>
+
+
+<DesignationDef>
+  <defName>SprayPlantDesignation</defName>
+  <label>treat with antifungal spray on area</label>
+  <targetType>Thing</targetType>
+  <texturePath>Item/SprayDesignationAOEJUBK</texturePath>
+</DesignationDef>
+
+<DesignationDef>
+  <defName>SprayPlantDesignation_Single</defName>
+  <label>treat with antifungal spray</label>
+  <targetType>Thing</targetType>
+  <texturePath>Item/SprayDesignationSoloJUBK</texturePath>
+</DesignationDef>
+
+
+
+
+<JobDef>
+  <defName>JUBR_Reload</defName>
+  <driverClass>Just_use_Blight_repellent.JobDriver_JUBR_Reload</driverClass>
+  <reportString>reloading the sprayer.</reportString>
+</JobDef>
+
+
+
+
+<JobDef>
+  <defName>SprayPlantJob</defName>
+  <driverClass>Just_use_Blight_repellent.JobDriver_SprayPlant</driverClass>
+  <reportString>spraying antifungal solution on TargetA area.</reportString>
+<alwaysShowWeapon>true</alwaysShowWeapon>
+</JobDef>
+
+<WorkGiverDef>
+  <defName>WorkGiver_SprayPlant</defName>
+  <label>spray antifungal solution on Area</label>
+  <giverClass>Just_use_Blight_repellent.WorkGiver_SprayPlant</giverClass>
+  <workType>Growing</workType>
+  <verb>spray plant</verb>
+  <gerund>spraying</gerund>
+  <priorityInType>7</priorityInType>
+  <scanThings>true</scanThings>
+  <scanCells>false</scanCells>
+  <requiredCapacities>
+    <li>Manipulation</li>
+  </requiredCapacities>
+</WorkGiverDef>
+
+
+
+<JobDef>
+  <defName>SprayPlantJob_Single</defName>
+  <driverClass>Just_use_Blight_repellent.JobDriver_SprayPlantSingle</driverClass>
+  <reportString>spraying antifungal solution on TargetA.</reportString>
+<alwaysShowWeapon>true</alwaysShowWeapon>
+</JobDef>
+
+<WorkGiverDef>
+  <defName>WorkGiver_SprayPlant_Single</defName>
+  <label>spray antifungal solution</label>
+  <giverClass>Just_use_Blight_repellent.WorkGiver_SprayPlantSingle</giverClass>
+  <workType>Growing</workType>
+  <verb>spray plant</verb>
+  <gerund>spraying</gerund>
+  <priorityInType>7</priorityInType>
+  <scanThings>true</scanThings>
+  <scanCells>false</scanCells>
+  <requiredCapacities>
+    <li>Manipulation</li>
+  </requiredCapacities>
+</WorkGiverDef>
+
+
+
+</Defs>
